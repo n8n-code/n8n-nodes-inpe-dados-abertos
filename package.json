@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-inpe-dados-abertos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "API de Dados Abertos com dados processados pelo INPE.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-inpe-dados-abertos",
